@@ -85,6 +85,15 @@ The Base documentation is organized into established sections (for example: `get
 - **Technical Reference**: API/method/component specs with parameters and return types.
 - **Contribute**: Information for contributors and process updates.
 
+## Installation
+
+To get started with the project, follow these steps:
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/lad-sharper/docs.git
+   cd docs
+
 #### Cookbook scope
 
 - The `cookbook/` section hosts use case-focused guides and patterns, not product-specific documentation.
